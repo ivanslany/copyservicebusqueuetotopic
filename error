@@ -1,0 +1,1 @@
+Copy-QueueToTopic-Final.ps1: Exception calling ".ctor" with "1" argument(s): "Could not load file or assembly 'Microsoft.Azure.Amqp, Version=2.4.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35'. The system cannot find the file specified."
